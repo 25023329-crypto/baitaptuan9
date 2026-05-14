@@ -1,0 +1,3 @@
+2026-05-14 12:41:04.252 [main] INFO  banksystem.CheckingAccount - Nạp tiền vãng lai thành công. Số tiền: 500.0
+2026-05-14 12:41:04.264 [main] INFO  banksystem.CheckingAccount - Nạp tiền vãng lai thành công. Số tiền: 100.0
+2026-05-14 12:41:04.274 [main] INFO  banksystem.CheckingAccount - Rút tiền vãng lai thành công. Số tiền: 200.0
